@@ -1,6 +1,6 @@
 ---
 name: fugue
-description: Take a fugue from subject to finished render in the open neu.daw project, stopping for approval at each checkpoint.
+description: Take a fugue from subject to finished render in the open project, stopping for approval at each checkpoint.
 ---
 
 Write a fugue in the open project, from subject to finished render. Write the subject within the first few calls, then one section at a time, so the user hears progress early. Plan in short written lines, not in your head.

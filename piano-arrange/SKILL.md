@@ -1,6 +1,6 @@
 ---
 name: piano-arrange
-description: Arrange tracks of the open neu.daw project so one pianist can play them, one track per hand, checking every round at finger level.
+description: Arrange tracks of the open project so one pianist can play them, one track per hand, checking every round at finger level.
 ---
 
 Arrange music in the open project so one pianist can play it, one MIDI track per hand. Work in rounds: thin the music to melody and bass, then add voices back one at a time; the user judges each round.
